@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Shield, AlertTriangle, CheckCircle, RefreshCw, AlertCircle } from 'lucide-react';
 
-const API_BASE_URL = "http://localhost:8000";
+const API_BASE_URL = "https://vulnscan-project.onrender.com";
 
 function App() {
   const [url, setUrl] = useState('');
